@@ -8,7 +8,6 @@
 [![ESP32](https://img.shields.io/badge/ESP32-DevKit_V1-10233F?style=flat-square&logo=espressif&logoColor=white)](https://www.espressif.com/)
 [![Arduino](https://img.shields.io/badge/Arduino-IDE-10233F?style=flat-square&logo=arduino&logoColor=7FD3E6)](https://www.arduino.cc/)
 [![C++](https://img.shields.io/badge/C%2B%2B-sketch-10233F?style=flat-square&logo=cplusplus&logoColor=F08A4B)](firmware/VoiceChanger/VoiceChanger.ino)
-[![Live simulation](https://img.shields.io/badge/live-simulation-D9A441?style=flat-square&logo=githubpages&logoColor=10233F)](https://zeyad-101.github.io/Voice-Changer-/)
 
 [Simulation](#-simulation) · [Effects](#-effects) · [Hardware](#-hardware) · [Build](#-build-and-flash) · [How it works](#-how-it-works) · [Troubleshooting](#-troubleshooting)
 
@@ -21,8 +20,6 @@ Hold a button, speak, let go, then play your voice back as a chipmunk, a monster
 ## 🧪 Simulation
 
 The repo includes a browser simulation of the whole build. It has the wiring diagram, a TFT close-up, the four buttons, a spectrum view and a serial monitor. You can drive it with a demo voice, your own mic, or an audio file.
-
-**[Open the live simulation](https://zeyad-101.github.io/Voice-Changer-/)**
 
 <img src="docs/media/simulation.png" alt="Simulation page after recording and playing back with the chipmunk effect" width="100%">
 
